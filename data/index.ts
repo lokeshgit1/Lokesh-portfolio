@@ -49,7 +49,7 @@ export const gridItems = [
 
   {
     id: 5,
-    title: "Currently building a JS Animation library",
+    title: "Currently building a EduTech Website in js",
     description: "The Inside Scoop",
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
@@ -72,35 +72,35 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "3D Solar System Planets to Explore",
-    des: "Explore the wonders of our solar system with this captivating 3D simulation of the planets using Three.js.",
-    img: "/p1.svg",
-    iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-    link: "/ui.earth.com",
+    title: "Real‑Time Chat & Video Call App",
+    des: "A feature‑rich chat platform with instant messaging, high‑quality video calls, and real‑time emoji reactions during live conversations.",
+    img: "/Screenshot 2025-09-27 233553.png",
+    iconLists: ["/re.svg", "/tail.svg", "/stream.svg", "/three.svg", "/fm.svg", "/c.svg"],
+    link: "https://convoza-frontend.vercel.app/auth",
   },
   {
     id: 2,
-    title: "Yoom - Video Conferencing App",
-    des: "Simplify your video conferencing experience with Yoom. Seamlessly connect with colleagues and friends.",
-    img: "/p2.svg",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
-    link: "/ui.yoom.com",
+    title: "AironFlex – AI Fitness Voice Plan Generator",
+    des: "An AI-powered fitness assistant that generates personalized workout and nutrition plans through natural voice interaction, helping you stay consistent and motivated.",
+    img: "/Screenshot 2025-09-28 142422.png",
+    iconLists: ["/re.svg", "/tail.svg", "/inngest.jpeg", "/ts.svg", "/c.svg", "/vapi.png"],
+    link: "https://aironflex-ai.vercel.app/",
   },
   {
     id: 3,
+    title: "URL Shortener – Smart Link Management",
+    des: "A modern SaaS tool that shortens long URLs into clean, shareable links with built‑in analytics, QR code generation, and custom branding options.",
+    img: "/urlShortner-thumbnail.png", // update with your actual image
+    iconLists: ["/re.svg", "/nodejs.png", "/Mongodb-Icon-Logo-Vector.svg-.png", "/express-js.png"], // adjust to your stack
+    link: "https://aiurlshortener.com", // replace with your real link
+  },
+  {
+    id: 4,
     title: "AI Image SaaS - Canva Application",
     des: "A REAL Software-as-a-Service app with AI features and a payments and credits system using the latest tech stack.",
     img: "/p3.svg",
     iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/c.svg"],
-    link: "/ui.aiimg.com",
-  },
-  {
-    id: 4,
-    title: "Animated Apple Iphone 3D Website",
-    des: "Recreated the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects..",
-    img: "/p4.svg",
-    iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
-    link: "/ui.apple.com",
+    link: "https://github.com/adrianhajdin/ai_saas_app",
   },
 ];
 
@@ -173,14 +173,14 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "Frontend Engineer Intern",
-    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
+    title: "FullStack Engineer Intern",
+    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity & using Node.js Scaling, Backend",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
   },
   {
     id: 2,
-    title: "Mobile App Dev - JSM Tech",
+    title: "Mobile App Intern - Syllogistek",
     desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp2.svg",
@@ -194,17 +194,18 @@ export const workExperience = [
   },
   {
     id: 4,
-    title: "Lead Frontend Developer",
-    desc: "Developed and maintained user-facing features using modern frontend technologies.",
+    title: "Backend Developer",
+    desc: "Designed, built, and optimized server-side applications and APIs, ensuring secure data handling, scalability, and seamless integration with frontend systems.",
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
-  },
+  }
 ];
 
 export const socialMedia = [
   {
     id: 1,
     img: "/git.svg",
+    link:"https://github.com/lokeshgit1"
   },
   {
     id: 2,
@@ -213,5 +214,6 @@ export const socialMedia = [
   {
     id: 3,
     img: "/link.svg",
+    link:"https://www.linkedin.com/in/ch-lokesh-reddy-78aa891a7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
   },
 ];
