@@ -60,7 +60,7 @@ const Hero = () => {
             Hi! I&apos;m Lokesh, a FullStack Developer based in India.
           </p>
 
-          <a href="#about">
+          <a href="#projects">
             <MagicButton
               title="Show my work"
               icon={<FaLocationArrow />}

@@ -92,7 +92,7 @@ export const projects = [
     des: "A modern SaaS tool that shortens long URLs into clean, shareable links with built‑in analytics, QR code generation, and custom branding options.",
     img: "/urlShortner-thumbnail.png", // update with your actual image
     iconLists: ["/re.svg", "/nodejs.png", "/Mongodb-Icon-Logo-Vector.svg-.png", "/express-js.png"], // adjust to your stack
-    link: "https://aiurlshortener.com", // replace with your real link
+    link: "https://url-shorter-pi.vercel.app/", // replace with your real link
   },
   {
     id: 4,
